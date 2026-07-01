@@ -1,0 +1,188 @@
+canonical_identifier: bkk:krp/KR6p0079/T/v1
+canonical_location: https://kanripo.org/bkk/KR6p0079/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 往生淨土懺願儀
+  identifiers:
+    krp: KR6p0079
+    cbeta: T47n1984
+    cbeta_old_id: T47n1984
+    authorityid: CA0003290
+    json_key: T1984
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T47/T47n1984.xml
+    old_id: T47n1984
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6p0079_000-T.yaml, hash: 'sha256:ed184cedfde62b689278b298fee3f1fab61e46e9cf585fb6557674a1887bb85f'}
+  - {seq: 1, filename: KR6p0079_001-T.yaml, hash: 'sha256:5802af1bb551a903caf7c0a29c58c63642f9421b5a41e9a7e071c675aed490bc'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6p0079_000-T.markers.yaml, hash: 'sha256:8e959b68c6a5f3cb6cab455a1e9167cdb369d6d6b1640c7ce4bfc8fae50262b1'}
+  - {seq: 1, role: markers, filename: assets/KR6p0079_001-T.markers.yaml, hash: 'sha256:28a0f281d334f9cc5bf139cefb8e54feb814fafbbb98bec083eee1923303a6d9'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6p0079_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 6540
+  label: 往生淨土懺願儀
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0079_T_001-mulu-1
+    span:
+    - body
+    - 432
+    - 432
+  label: 1 嚴淨道場
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0079_T_001-mulu-2
+    span:
+    - body
+    - 675
+    - 675
+  label: 2 明方便法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0079_T_001-mulu-3
+    span:
+    - body
+    - 851
+    - 851
+  label: 3 明正修意
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0079_T_001-mulu-4
+    span:
+    - body
+    - 1314
+    - 1314
+  label: 4 燒香散華
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0079_T_001-mulu-5
+    span:
+    - body
+    - 1744
+    - 1744
+  label: 5 禮請法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0079_T_001-mulu-6
+    span:
+    - body
+    - 2846
+    - 2846
+  label: 6 讚歎法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0079_T_001-mulu-7
+    span:
+    - body
+    - 3040
+    - 3040
+  label: 7 禮佛法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0079_T_001-mulu-8
+    span:
+    - body
+    - 3885
+    - 3885
+  label: 8 懺願法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0079_T_001-mulu-9
+    span:
+    - body
+    - 3902
+    - 3902
+  label: 1 懺悔法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0079_T_001-mulu-10
+    span:
+    - body
+    - 4780
+    - 4780
+  label: 2 勸請法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0079_T_001-mulu-11
+    span:
+    - body
+    - 4937
+    - 4937
+  label: 3 隨喜法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0079_T_001-mulu-12
+    span:
+    - body
+    - 5020
+    - 5020
+  label: 4 迴向法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0079_T_001-mulu-13
+    span:
+    - body
+    - 5101
+    - 5101
+  label: 5 發願法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0079_T_001-mulu-14
+    span:
+    - body
+    - 5413
+    - 5413
+  label: 9 旋遶誦經法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0079_T_001-mulu-15
+    span:
+    - body
+    - 5755
+    - 5755
+  label: 10 坐禪法
+  type: mulu
+  level: 1
+hash: sha256:3a89cd34642387c8920fc4bc9d74e80ff543ab9991fbe2478d2e696b6c5106fe

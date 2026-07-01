@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6p0079/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 往生淨土懺願儀
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T47/T47n1984.xml
+    old_id: T47n1984
+hash: sha256:ed184cedfde62b689278b298fee3f1fab61e46e9cf585fb6557674a1887bb85f
