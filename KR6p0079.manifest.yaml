@@ -25,9 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6p0079_000.yaml, hash: 'sha256:ed184cedfde62b689278b298fee3f1fab61e46e9cf585fb6557674a1887bb85f'}
-  - {seq: 1, filename: KR6p0079_001.yaml, hash: 'sha256:f9734b795173c22b678e0a2f7ad0d4f05e69690a3c04a7a14a0b9f5c745ac34c'}
+  - {seq: 1, filename: KR6p0079_001.yaml, hash: 'sha256:5802af1bb551a903caf7c0a29c58c63642f9421b5a41e9a7e071c675aed490bc'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6p0079_001.markers.yaml, hash: 'sha256:87aff2db801985a3d97d2d508925755eb9524a280a114f737a5969cde857d157'}
+  - {seq: 0, role: markers, filename: assets/KR6p0079_000.markers.yaml, hash: 'sha256:6dd50451bd8970cec23c9613e3017cb495f6242f1ba8d1ebc974b7fb96ea712e'}
+  - {seq: 1, role: markers, filename: assets/KR6p0079_001.markers.yaml, hash: 'sha256:8dfe57f1bbe933901fa358a0bc466e893bf78fc3d7c2fc430d12d73197cd0d72'}
 table_of_contents:
 - ref:
     seq: 1
@@ -189,7 +190,4 @@ table_of_contents:
   label: 10 坐禪法
   type: mulu
   level: 1
-hash: sha256:408961377763e64a39f2d6bb05c2477271d52d621c0b23d28ee979f6da32b30a
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:0f4f4f990a8eb103f99afd2a9730f6f2d23f1a22aa2728bf31d56363cafd0127
