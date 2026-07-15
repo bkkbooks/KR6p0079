@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6p0079/v1
 canonical_location: https://kanripo.org/bkk/KR6p0079/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 往生淨土懺願儀
   identifiers:
@@ -25,10 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6p0079_000.yaml, hash: 'sha256:ed184cedfde62b689278b298fee3f1fab61e46e9cf585fb6557674a1887bb85f'}
-  - {seq: 1, filename: KR6p0079_001.yaml, hash: 'sha256:5802af1bb551a903caf7c0a29c58c63642f9421b5a41e9a7e071c675aed490bc'}
+  - {seq: 1, filename: KR6p0079_001.yaml, hash: 'sha256:18d268a7d951a9005c699d58de60c00411899d72a950a8cdc240c1e211615c33'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6p0079_000.markers.yaml, hash: 'sha256:6dd50451bd8970cec23c9613e3017cb495f6242f1ba8d1ebc974b7fb96ea712e'}
-  - {seq: 1, role: markers, filename: assets/KR6p0079_001.markers.yaml, hash: 'sha256:8dfe57f1bbe933901fa358a0bc466e893bf78fc3d7c2fc430d12d73197cd0d72'}
+  - {seq: 1, role: markers, filename: assets/KR6p0079_001.markers.yaml, hash: 'sha256:dcaa7ea58e0f8dbae4ded3d659edffaf8b5ded518a8a46ec5361ab4ff12fcecb'}
 table_of_contents:
 - ref:
     seq: 1
@@ -190,4 +190,7 @@ table_of_contents:
   label: 10 坐禪法
   type: mulu
   level: 1
-hash: sha256:0f4f4f990a8eb103f99afd2a9730f6f2d23f1a22aa2728bf31d56363cafd0127
+hash: sha256:b9fe6ad6bf36dcc520980b051ccc62a4c2c842cb3ec1e7f63147b926a451c418
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
